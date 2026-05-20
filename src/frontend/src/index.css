@@ -1,0 +1,125 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: "Lora";
+  src: url("/assets/fonts/Lora.woff2") format("woff2");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "DM Sans";
+  src: url("/assets/fonts/DMSans.woff2") format("woff2");
+  font-display: swap;
+}
+
+@layer base {
+  :root {
+    --font-display: "Lora";
+    --font-body: "DM Sans";
+    --font-mono: monospace;
+    --radius: 0.625rem;
+
+    --background: 0.96 0.015 75;
+    --foreground: 0.2 0.03 50;
+    --card: 0.98 0.01 75;
+    --card-foreground: 0.2 0.03 50;
+    --popover: 0.98 0.01 75;
+    --popover-foreground: 0.2 0.03 50;
+
+    --primary: 0.45 0.12 30;
+    --primary-foreground: 0.96 0.01 30;
+
+    --secondary: 0.72 0.15 85;
+    --secondary-foreground: 0.12 0.0 0;
+    --muted: 0.92 0.02 75;
+    --muted-foreground: 0.5 0.02 50;
+
+    --accent: 0.55 0.12 160;
+    --accent-foreground: 0.96 0.01 160;
+
+    --destructive: 0.55 0.2 25;
+    --destructive-foreground: 0.96 0.01 25;
+
+    --border: 0.88 0.025 75;
+    --input: 0.88 0.025 75;
+    --ring: 0.45 0.12 30;
+
+    --chart-1: 0.42 0.18 240;
+    --chart-2: 0.55 0.15 150;
+    --chart-3: 0.7 0.15 85;
+    --chart-4: 0.55 0.2 25;
+    --chart-5: 0.72 0.15 85;
+
+    --sidebar: 0.96 0.015 75;
+    --sidebar-foreground: 0.2 0.03 50;
+    --sidebar-primary: 0.45 0.12 30;
+    --sidebar-primary-foreground: 0.96 0.01 30;
+    --sidebar-accent: 0.92 0.02 75;
+    --sidebar-accent-foreground: 0.3 0.03 50;
+    --sidebar-border: 0.88 0.025 75;
+    --sidebar-ring: 0.45 0.12 30;
+
+    --success: 0.55 0.15 150;
+    --warning: 0.7 0.15 85;
+  }
+
+  .dark {
+    --background: 0.14 0.015 50;
+    --foreground: 0.92 0.01 60;
+    --card: 0.18 0.018 50;
+    --card-foreground: 0.92 0.01 60;
+    --popover: 0.18 0.018 50;
+    --popover-foreground: 0.92 0.01 60;
+
+    --primary: 0.72 0.17 70;
+    --primary-foreground: 0.14 0.015 70;
+
+    --secondary: 0.75 0.18 25;
+    --secondary-foreground: 0.95 0.005 25;
+    --muted: 0.22 0.02 50;
+    --muted-foreground: 0.52 0.012 55;
+
+    --accent: 0.58 0.14 160;
+    --accent-foreground: 0.95 0.005 160;
+
+    --destructive: 0.55 0.22 25;
+    --destructive-foreground: 0.92 0.01 25;
+
+    --border: 0.28 0.02 50;
+    --input: 0.28 0.02 50;
+    --ring: 0.72 0.17 70;
+
+    --chart-1: 0.65 0.2 240;
+    --chart-2: 0.65 0.18 150;
+    --chart-3: 0.72 0.18 85;
+    --chart-4: 0.65 0.2 25;
+    --chart-5: 0.72 0.15 85;
+
+    --sidebar: 0.14 0.015 50;
+    --sidebar-foreground: 0.92 0.01 60;
+    --sidebar-primary: 0.72 0.17 70;
+    --sidebar-primary-foreground: 0.14 0.015 70;
+    --sidebar-accent: 0.22 0.02 50;
+    --sidebar-accent-foreground: 0.82 0.01 60;
+    --sidebar-border: 0.28 0.02 50;
+    --sidebar-ring: 0.72 0.17 70;
+
+    --success: 0.6 0.16 150;
+    --warning: 0.72 0.15 85;
+  }
+
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-body antialiased;
+  }
+}
+
+@layer utilities {
+  .transition-smooth {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+}

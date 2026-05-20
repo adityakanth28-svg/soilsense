@@ -1,0 +1,9 @@
+// Version: 4.0.0
+type NewActor__573956140 = {};
+type OldActor__833298278 = {};
+{
+  "20260520_000000_InitSoil" : OldActor__833298278 -> NewActor__573956140
+}
+actor  {
+  
+};

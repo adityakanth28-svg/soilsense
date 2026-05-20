@@ -1,0 +1,45 @@
+type SoilProfile = 
+ record {
+   dataPoints: vec DataPoint;
+   id: nat;
+   location: text;
+   name: text;
+   soilType: text;
+ };
+type RiskResult = 
+ record {
+   alertLevel: AlertLevel;
+   recommendations: vec text;
+   score: nat;
+ };
+type RiskInput = 
+ record {
+   cropType: text;
+   ec: float64;
+   irrigationFrequency: text;
+   moisture: float64;
+   soilType: text;
+ };
+type DataPoint = 
+ record {
+   ec: float64;
+   moisture: float64;
+   month: text;
+ };
+type CropThreshold = 
+ record {
+   crop: text;
+   maxEc: float64;
+   unit: text;
+ };
+type AlertLevel = 
+ variant {
+   high;
+   low;
+   medium;
+ };
+service : {
+  calculateRisk: (input: RiskInput) -> (RiskResult);
+  getCropThresholds: () -> (vec CropThreshold) query;
+  getSoilProfiles: () -> (vec SoilProfile) query;
+}

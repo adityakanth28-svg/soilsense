@@ -1,0 +1,19 @@
+{
+  "overview": "An educational and interactive website about soil salinity and moisture impacts, featuring a data explorer with charts and a decision-support risk calculator for farmers, scientists, and students.",
+  "features": [
+    "Educational pages on soil salinity and moisture concepts, classifications, and crop tolerance thresholds",
+    "Interactive data explorer with Recharts scatter plots and trend lines for 5 sample soil profiles",
+    "Threshold band overlays showing optimal, moderate-stress, and severe-stress crop zones",
+    "Decision-support risk calculator with form inputs producing color-coded risk scores and recommendations",
+    "Responsive design with dark mode support for all audience types"
+  ],
+  "category": "productivity",
+  "tags": [
+    "soil-science",
+    "agriculture",
+    "education",
+    "data-visualization",
+    "decision-support"
+  ],
+  "last_updated": "2026-05-20T13:21:58.571Z"
+}
